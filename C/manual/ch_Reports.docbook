@@ -3006,7 +3006,20 @@ Income (type INCOME)
       <sect3>
         <title>Customer Report</title>
 
-        <para></para>
+        <para>This report provides a history of posted invoices and
+          payments associated with a customer. Hyperlinks to invoices
+          and the payments are offered.
+        </para>
+
+        <para>It also uses heuristics to provide linked details for
+          each invoice and payment to assist in invoice matching:
+          posted invoices link to payments, and payments link to
+          associated posted invoices. Payments spanning multiple
+          invoices are appropriately shown. To assist in visual
+          matching, hover the mouse over the transactions to highlight
+          the corresponding linked transactions. Click to toggle
+          highlights.
+        </para>
       </sect3>
 
       <sect3>
